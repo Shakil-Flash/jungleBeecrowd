@@ -4,4 +4,5 @@ fun main() {
 
     val average = x / y
     println("${"%.3f".format(average)} km/l")
+    println("Hi Everyone")
 }
