@@ -7,4 +7,5 @@ fun main() {
     val maiorFinal = (maiorAB + C + abs(maiorAB - C)) / 2
 
     println("$maiorFinal eh o maior")
+    println("Hello Friends")
 }
